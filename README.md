@@ -83,7 +83,7 @@
 <img src="https://img.shields.io/badge/LINKEDIN-JUAN%20FELIPE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:juanfelipepnieto1920@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-juanfelipepnieto1920%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-JUAN%20FELIPE-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/jfpn1920">
 <img src="https://img.shields.io/badge/GITHUB-jfpn1920-181717?style=for-the-badge&logo=github&logoColor=white"/>
